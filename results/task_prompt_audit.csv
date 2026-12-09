@@ -1,0 +1,7 @@
+episode_index,task_index,task_name,expected_behavior,observed_behavior,prompt_match,notes
+15,0,turning_on_radio,Turn on the radio in the living room,Robot turns on the radio,yes,User-reviewed head-camera video
+3139,15,bringing_in_wood,Move three plywood sheets from garden to corridor floor,Robot moved all three plywood sheets as instructed,yes,User-reviewed head-camera video
+4211,21,collecting_childrens_toys,"Place two dice, two teddy bears, and two board games in the same bookcase",Robot placed all six objects in the same bookcase,yes,Manually reviewed head-camera video
+4766,23,boxing_books_up_for_storage,Put all six books from the living room bookcases into the box,Robot placed all six books into the box,yes,Manually reviewed head-camera video
+5565,27,sorting_household_items,Organize household items from bedroom baskets in specified bathroom locations,Robot completed all required placements and arrangements,yes,Manually reviewed head-camera video
+3145,15,bringing_in_wood,Move three plywood sheets from the garden to the corridor,Completed all three placements; appeared to bump into a wall and correct its movement,yes,"Manual head-camera review; possible minor collision, not independently confirmed"

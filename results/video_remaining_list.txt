@@ -1,0 +1,7 @@
+videos/observation.rgb.left_realsense_link_camera_0/chunk-054/file-013.mp4
+videos/observation.rgb.left_realsense_link_camera_0/chunk-072/file-004.mp4
+videos/observation.rgb.right_realsense_link_camera_0/chunk-061/file-005.mp4
+videos/observation.rgb.right_realsense_link_camera_0/chunk-043/file-008.mp4
+videos/observation.rgb.right_realsense_link_camera_0/chunk-015/file-011.mp4
+videos/observation.rgb.right_realsense_link_camera_0/chunk-070/file-000.mp4
+videos/observation.rgb.right_realsense_link_camera_0/chunk-015/file-013.mp4

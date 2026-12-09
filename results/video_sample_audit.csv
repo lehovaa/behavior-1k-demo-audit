@@ -1,0 +1,16 @@
+video,camera,video_frames,fps,duration,episodes,episode_frames,frame_mismatches,boundary_errors,gaps,overlaps,unaccounted_frames,continuous_from_start,duration_match,passed
+videos/observation.rgb.zed_link_camera_0/chunk-021/file-003.mp4,observation.rgb.zed_link_camera_0,66236,30.0,2207.866667,3,66236,0,0,0,0,0,True,True,True
+videos/observation.rgb.zed_link_camera_0/chunk-023/file-036.mp4,observation.rgb.zed_link_camera_0,118768,30.0,3958.933333,6,118768,0,0,0,0,0,True,True,True
+videos/observation.rgb.zed_link_camera_0/chunk-027/file-031.mp4,observation.rgb.zed_link_camera_0,82632,30.0,2754.4,5,82632,0,0,0,0,0,True,True,True
+videos/observation.rgb.zed_link_camera_0/chunk-044/file-012.mp4,observation.rgb.zed_link_camera_0,40082,30.0,1336.066667,3,40082,0,0,0,0,0,True,True,True
+videos/observation.rgb.zed_link_camera_0/chunk-015/file-037.mp4,observation.rgb.zed_link_camera_0,53645,30.0,1788.166667,4,53645,0,0,0,0,0,True,True,True
+videos/observation.rgb.left_realsense_link_camera_0/chunk-061/file-005.mp4,observation.rgb.left_realsense_link_camera_0,137320,30.0,4577.333333,12,137320,0,0,0,0,0,True,True,True
+videos/observation.rgb.left_realsense_link_camera_0/chunk-016/file-007.mp4,observation.rgb.left_realsense_link_camera_0,286549,30.0,9551.633333,19,286549,0,0,0,0,0,True,True,True
+videos/observation.rgb.left_realsense_link_camera_0/chunk-023/file-017.mp4,observation.rgb.left_realsense_link_camera_0,230679,30.0,7689.3,11,230679,0,0,0,0,0,True,True,True
+videos/observation.rgb.left_realsense_link_camera_0/chunk-054/file-013.mp4,observation.rgb.left_realsense_link_camera_0,127261,30.0,4242.033333,11,127261,0,0,0,0,0,True,True,True
+videos/observation.rgb.left_realsense_link_camera_0/chunk-072/file-004.mp4,observation.rgb.left_realsense_link_camera_0,342773,30.0,11425.766667,40,342773,0,0,0,0,0,True,True,True
+videos/observation.rgb.right_realsense_link_camera_0/chunk-061/file-005.mp4,observation.rgb.right_realsense_link_camera_0,187688,30.0,6256.266667,16,187688,0,0,0,0,0,True,True,True
+videos/observation.rgb.right_realsense_link_camera_0/chunk-043/file-008.mp4,observation.rgb.right_realsense_link_camera_0,186291,30.0,6209.7,11,186291,0,0,0,0,0,True,True,True
+videos/observation.rgb.right_realsense_link_camera_0/chunk-015/file-011.mp4,observation.rgb.right_realsense_link_camera_0,186185,30.0,6206.166667,15,186185,0,0,0,0,0,True,True,True
+videos/observation.rgb.right_realsense_link_camera_0/chunk-070/file-000.mp4,observation.rgb.right_realsense_link_camera_0,182220,30.0,6074.0,23,182220,0,0,0,0,0,True,True,True
+videos/observation.rgb.right_realsense_link_camera_0/chunk-015/file-013.mp4,observation.rgb.right_realsense_link_camera_0,180713,30.0,6023.766667,12,180713,0,0,0,0,0,True,True,True

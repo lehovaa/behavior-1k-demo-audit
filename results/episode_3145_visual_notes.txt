@@ -1,0 +1,21 @@
+Episode: 3145
+Reviewed frames: approximately 5434-5583
+Reason for review: Three zero-valued intervals in action dimension 2.
+
+Visual observation:
+The robot appeared to approach a doorway or window opening,
+bump into an obstacle, and back up.
+
+Action observation:
+Action dimension 2 became zero three times while other
+base action dimensions sometimes remained active.
+
+Interpretation:
+The zero intervals may correspond to obstacle avoidance or
+corrective navigation behavior. No confirmed recording error.
+
+Potential training relevance:
+The demonstration may contain a collision and corrective
+behavior, but task success and training impact were not verified.
+
+Classification: Possible corrective behavior; not confirmed data corruption.
